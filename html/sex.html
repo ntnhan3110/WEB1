@@ -1,0 +1,136 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thông tin đơn hàng hoa</title>
+    <style>
+        label {
+            display: block;
+            padding-top: 0.2em;
+            padding-bottom: 0.2em;
+        }
+        div.fl {
+            float: left;
+            margin-right: 0.6em;
+        }
+        select.hoa {
+            width: 8em;
+        }
+        select.date {
+            width: 4em;
+        }
+        input[type="text"] {
+            width: 5em;
+        }
+        div#mainForm {
+            border: 1px solid;
+            padding: 10px;
+        }
+        div#submit {
+            padding-top: 0.2em;
+            clear: both;
+        }
+        div.sep {
+            float: left;
+            margin-left: 0.0em;
+            margin-right: 0.6em;
+            padding-top: 1.8em;
+        }
+        div.simple {
+            float: left;
+            padding-top: 0.5em;
+        }
+        fieldset {
+            width: 17em;
+            margin-bottom: 0.2em;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <div id="mainForm">
+            <fieldset>
+                <legend>Thông tin mua hoa</legend>
+                <div>
+                    <label for="flowerType">Loại hoa:</label>
+                    <select name="Flower" class="hoa">
+                        <option value="-1">Chọn hoa</option>
+                        <option value="Rose">Hoa hồng</option>
+                        <option value="Daisy">Hoa cúc</option>
+                        <option value="Tulip" selected>Hoa Tulip</option>
+                        <option value="Lily">Hoa Lily</option>
+                    </select>
+                </div>
+                <div class="fl">
+                    <label for="flowerColor">Màu hoa:</label>
+                    <select class="hoa" name="Color">
+                        <option value="-1">Chọn màu</option>
+                        <option value="Yellow">Màu vàng</option>
+                        <option value="Red">Đỏ</option>
+                        <option value="White">Trắng</option>
+                        <option value="Black" selected>Đen</option>
+                    </select>
+                </div>
+                <div class="fl">
+                    <label for="quantity">Số lượng:</label>
+                    <input type="radio" name="optUnit" checked />Bó
+                    <input type="radio" name="optUnit"/>Cành
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Trang trí</legend>
+                <div class="fl">
+                    <input type="checkbox" name="cknap" id="cknap"> Gói giấy
+                </div>
+                <div class="simple">
+                    <textarea name="Note" cols="30" rows="4" placeholder="Ghi lời chúc"></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Ngày giao:</legend>
+                <div class="fl">
+                    <label for="Month">Tháng</label>
+                    <select name="Month" class="date">
+                        <option value="1">Tháng 1</option>
+                        <option value="2">Tháng 2</option>
+                        <option value="3" selected>Tháng 3</option>
+                    </select>
+                </div>
+                <div class="sep">/</div>
+                <div class="fl">
+                    <label for="Day">Ngày</label>
+                    <select id="Day" name="Day">
+                        <option value="1">1</option>
+                        <option value="2">2</option>
+                        <option value="3" selected>30</option>
+                    </select>
+                </div>
+                <div class="sep">/</div>
+                <div class="fl">
+                    <label for="Year">Năm</label>
+                    <select class="date" name="Year">
+                        <option value="2021">2021</option>
+                        <option value="2022" selected>2022</option>
+                        <option value="2023">2023</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <fieldset id="Price">
+                <legend>Thành tiền (VNĐ)</legend>
+                <label for="totalPrice">1,000,000 VND</label>
+                <div id="submit">
+                    <input type="button" value="Tính tiền">
+                    <input type="submit" value="Bước kế tiếp">
+                </div>
+            </fieldset>
+        </div>
+    </form>
+</body>
+</html>
+
+    
